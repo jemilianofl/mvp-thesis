@@ -55,3 +55,16 @@ visualizar_anomalias.py
 /main.py
 arbol.txt
 *tevzbu.geojson
+
+# Descarga cruda de Hansen (se regenera con 08a_hansen_celdas.py)
+Datos/01_Crudos/hansen/
+
+# Salidas pesadas de la v2 y figuras regenerables
+Datos/v2/
+figuras_tesis/
+Codigo_v2/.env
+Codigo_v2/series/
+Codigo_v2/fisicas/
+
+# Respaldo local de la malla anterior
+Datos/01_Crudos/malla_regional_yucatan_8368.geojson

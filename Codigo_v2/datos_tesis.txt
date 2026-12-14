@@ -1,0 +1,25 @@
+celdas_malla: 3943
+area_celda_km2_promedio: 35.11
+escenas_celda_totales: 4232571
+escenas_celda_validas: 3042672
+pct_escenas_descartadas_por_nubes: 28.1
+observaciones_por_sensor: {'S2': 2050556, 'L8': 668155, 'L9': 323961}
+observaciones_por_celda_por_anio_mediana: 59.5
+clima_origen_precip_pct: {'ESTACION': 85.6, 'DAYMET_CORREGIDO': 8.0, 'NORMAL_CLIMATOLOGICA': 5.9, 'DAYMET_SIN_CORREGIR': 0.5}
+clima_origen_temp_pct: {'ESTACION': 84.1, 'DAYMET_CORREGIDO': 9.4, 'NORMAL_CLIMATOLOGICA': 6.0, 'DAYMET_SIN_CORREGIR': 0.5}
+clima_ultima_fecha: 2026-12-13
+celdas_con_observaciones: 3942
+celdas_evaluables: 3915
+celdas_vegetacion: 3720
+dias_entre_observaciones_mediana: 5.0
+rmse_linea_base_ndvi_mediana: 0.0529
+pct_radar_imputado_mediana: 0.7
+celda_ejemplo: HEX_7218
+pares_correlacion_mayor_0.9: []
+pct_consenso_monitoreo_con_clima: 12.79
+pct_consenso_monitoreo_sin_clima: 6.99
+lstm_metricas: {'variables': ['NDVI', 'BSI', 'GCI', 'ANOM_NDVI', 'ANOM_BSI', 'RADAR_VV', 'RADAR_VH', 'PRECIP_30D', 'PRECIP_90D', 'TMAX_30D', 'ESTRES_30D', 'DT_DIAS'], 'ventana': 6, 'perdida': 'bce', 'pesos_clase': {'0': 0.5491008495230424, '1': 5.591561600837039}, 'n_celdas': {'entrenamiento': 2600, 'validacion': 557, 'prueba': 558}, 'n_secuencias': {'entrenamiento': 1068827, 'validacion': 44795, 'prueba': 100004}, 'cortes': {'entrenamiento': '2023-12-31', 'validacion': '2024-12-31'}, 'epocas_entrenadas': 32, 'prueba_fidelidad_vs_consenso': {'n': 100004, 'positivos': 9777, 'precision': 0.4127173136461062, 'exhaustividad': 0.7090109440523678, 'f1': 0.5217325857072969, 'kappa': 0.4542880123244206, 'matriz_confusion': [[80363, 9864], [2845, 6932]], 'pr_auc': 0.5706431934132618, 'roc_auc': 0.8877453554269293}}
+fecha_estado_actual: 2026-12-13
+niveles_estado_actual: {'ESTABLE': 3672, 'ALERTA': 163, 'CRITICO': 54, 'SIN_OBS_RECIENTE': 26}
+edad_dato_mediana_dias: 4.0
+pct_celdas_con_dato_menor_16_dias: 95.7
